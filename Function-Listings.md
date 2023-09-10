@@ -13,7 +13,7 @@ json_load_classful(filename, [classField])
 | `filename` | `String` | The JSON file to load from. |
 | `classField` | `String` | *Optional: The key to indicate the class type with. Default: The value set for `CLASSFUL_JSON_DEFAULT_CLASSFIELD`* |
 
-### Returns
+### Return Value
 
 Any JSON-supported type or constructor-built struct.
 
@@ -40,7 +40,7 @@ json_parse_classful(str, [classField])
 | `str` | `String` | The JSON string to decode. |
 | `classField` | `String` | *Optional: The key to indicate the class type with. Default: The value set for `CLASSFUL_JSON_DEFAULT_CLASSFIELD`* |
 
-### Returns
+### Return Value
 
 Any JSON-supported type or constructor-built struct.
 
@@ -70,7 +70,7 @@ json_save_classful(filename, value, [prettify], [classField])
 | `prettify` | `Bool` | *Optional: Whether the resulting JSON file should be prettified. Default: false* |
 | `classField` | `String` | *Optional: The key to indicate the class type with. Default: The value set for `CLASSFUL_JSON_DEFAULT_CLASSFIELD`* |
 
-### Returns
+### Return Value
 
 N/A
 
@@ -99,7 +99,7 @@ json_stringify_classful(value, [prettify], [classField])
 | `prettify` | `Bool` | *Optional: Whether the resulting JSON string should be prettified. Default: false* |
 | `classField` | `String` | *Optional: The key to indicate the class type with. Default: The value set for `CLASSFUL_JSON_DEFAULT_CLASSFIELD`* |
 
-### Returns
+### Return Value
 
 N/A
 
